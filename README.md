@@ -11,8 +11,8 @@
 
 | Name | Roll Number |
 |------|-------------|
-| Noman Ali | 24F-AI-202 |
 | Muhammad Ibrahim | 24F-AI-201 |
+| Noman Ali | 24F-AI-202 |
 | Ali Muhammad | 24F-AI-203 |
 | Muhammad Gulab | 24F-AI-204 |
 
